@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+}
+.out:hover{
+ background-color: #008e76 !important;
+color: white !important;
+border: #00bfa5;
+transition:0.3s
+}
+.out{
+background-color:white !important ;
+color: #00bfa5 !important;
+border: #00bfa5  ;
+}
+.con{
+ background-color: #008e76 !important;
+color: white;
+border: #00bfa5;
+}
+.con:hover{
+   background-color:white !important;
+color: #00bfa5; 
+border: #00bfa5;
+transition: 0.3s;
+}
+.custom-bullet::marker {
+  color: #007bff; /* غير اللون هنا كما تريد */
+}
+/* تغيير لون كل النقاط */
+.slick-dots li button:before {
+    margin-top:30px !important;
+  font-size: 18px !important;
+  color: #bbb !important; /* لون النقاط غير الفعالة */
+  opacity: 1 !important;
+}
+
+/* تغيير لون النقطة النشطة */
+.slick-dots li.slick-active button:before {
+  color: #007BFF !important; /* لون النقطة الفعالة */
+}
+.lis:hover{
+    background-color: #5fa9f8;
+  color: white;
+}
